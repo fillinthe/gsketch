@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.28 (2026-12-02)
+
+- **Light and dark look**: Settings › Appearance has Dark, Light and Match the system. Menus, panels and dialogs change; the 3D view stays the same. Dark stays the default.
+- **Buttons read better**: text on blue buttons is white, and dropdowns show the hand pointer.
+
 ## 0.1.27 (2026-11-22)
 
 - **Your data, your choice**: GSketch now says what it sends to get better (which features get used and short problem reports, with your account when you're signed in; never your models or file names). Settings › Help improve GSketch turns it off, and Delete my data removes what was sent.
