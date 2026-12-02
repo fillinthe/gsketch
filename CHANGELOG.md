@@ -2,6 +2,10 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.29 (2026-12-02)
+
+- **Updates install by themselves**: GSketch checks when it opens and every hour, installs a new version in the background and offers a restart. Settings › Install updates by themselves turns it off. Every download is checked against SHA256SUMS.txt first.
+
 ## 0.1.28 (2026-12-02)
 
 - **Light and dark look**: Settings › Appearance has Dark, Light and Match the system. Menus, panels and dialogs change; the 3D view stays the same. Dark stays the default.
