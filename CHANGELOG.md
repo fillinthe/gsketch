@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.30 (2026-12-02)
+
+- **No quitting during a save**: while your work is being saved to your account or sent to GCarve, GSketch stays open until it is done. If the save fails, it stays open and says so.
+- **Mac: Quit from the Dock and logging out ask about unsaved changes**, as closing the window already did.
+
 ## 0.1.29 (2026-12-02)
 
 - **Updates install by themselves**: GSketch checks when it opens and every hour, installs a new version in the background and offers a restart. Settings › Install updates by themselves turns it off. Every download is checked against SHA256SUMS.txt first.
