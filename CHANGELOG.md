@@ -2,6 +2,11 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.31 (2026-12-07)
+
+- **Push/Pull fix**: pushing or pulling some faces (one whose outline runs along the same edge twice, or a push by next to nothing) could stop GSketch. It now carries on.
+- **Lists**: buttons inside a list row get their own clicks.
+
 ## 0.1.30 (2026-12-02)
 
 - **No quitting during a save**: while your work is being saved to your account or sent to GCarve, GSketch stays open until it is done. If the save fails, it stays open and says so.
