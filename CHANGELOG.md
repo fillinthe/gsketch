@@ -2,6 +2,10 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.32 (2026-12-08)
+
+- **No Donate for supporters**: signed in with a Pro or founder account, GSketch no longer shows Donate (top bar, Help menu, Settings or the command palette).
+
 ## 0.1.31 (2026-12-07)
 
 - **Push/Pull fix**: pushing or pulling some faces (one whose outline runs along the same edge twice, or a push by next to nothing) could stop GSketch. It now carries on.
