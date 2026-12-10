@@ -2,6 +2,12 @@
 
 Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
 
+## 0.1.33 (2026-12-10)
+
+- **The same look as GCarve**: the top bar and tool icons match GCarve. Sign in, the Donate heart and Update GSketch sit at the top right; tool names show in the tooltips, or under the icons with View › Names Under the Tools.
+- **Mac: a new install window** when you open the download.
+- **Windows 7 / 8 builds start on real PCs**: the win7 64-bit and 32-bit downloads crashed at start on real Windows (they only ran under Wine). Both now open and draw, checked on a Windows 11 laptop.
+
 ## 0.1.32 (2026-12-08)
 
 - **No Donate for supporters**: signed in with a Pro or founder account, GSketch no longer shows Donate (top bar, Help menu, Settings or the command palette).
