@@ -1,6 +1,18 @@
 # Changelog
 
-Downloads for every version are on the [releases page](https://github.com/fillinthe/gsketch/releases).
+Downloads for every version are on the [releases page](https://github.com/gworkshopapps/gsketch/releases).
+
+## 0.1.34 (2026-12-10)
+
+- **Open .gsk files from Finder or Explorer**: double-click a model to open it in GSketch (on Windows after running `install.cmd`).
+- **Your own tool order**: drag a tool on the tool rail onto another to move it; View › Reset Tool Order puts them back.
+- **Joinery**: Edit › Joinery › Cut Mortise and Tenon (two touching boards), next to Cut Dado or Rabbet. The cut list gives a tenoned board its full length.
+- **Cabinets**: drawers can go below the doors (Cabinet box › Drawers below the doors).
+- **Textures**: drag a texture along its face (Entity Info › Drag on the face to move it).
+- **Scaled drawings (PDF)**: Chinese, Japanese, Korean and Vietnamese text now prints.
+- **SketchUp export (.skp)**: tags and scenes are kept.
+- **Vietnamese**: GSketch in Tiếng Việt (Edit › Settings › Language).
+- Update checks follow the new release page at github.com/gworkshopapps/gsketch.
 
 ## 0.1.33 (2026-12-10)
 

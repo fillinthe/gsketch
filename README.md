@@ -2,11 +2,11 @@
 
 **Free SketchUp-style 3D modelling for Mac, Windows and Linux.** Draw a shape, push/pull it into a solid, snap to corners and axes, type exact sizes as you go, and send the panels to [GCarve](https://gcarve.app) to cut on a CNC router.
 
-[![Latest release](https://img.shields.io/github/v/release/fillinthe/gsketch?label=download&color=1a73e8)](https://github.com/fillinthe/gsketch/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/fillinthe/gsketch/total?color=1a73e8)](https://github.com/fillinthe/gsketch/releases)
+[![Latest release](https://img.shields.io/github/v/release/gworkshopapps/gsketch?label=download&color=1a73e8)](https://github.com/gworkshopapps/gsketch/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/gworkshopapps/gsketch/total?color=1a73e8)](https://github.com/gworkshopapps/gsketch/releases)
 [![Web app](https://img.shields.io/badge/try%20it-gsketch.app-f39c12)](https://gsketch.app/app/)
 
-[**Download**](https://github.com/fillinthe/gsketch/releases/latest) · [Use it online](https://gsketch.app/app/) · [Website](https://gsketch.app) · [User manual](https://gsketch.app/docs/) · [Support](https://gworkshop.app/support/) · [Donate](https://gsketch.app/donate/)
+[**Download**](https://github.com/gworkshopapps/gsketch/releases/latest) · [Use it online](https://gsketch.app/app/) · [Website](https://gsketch.app) · [User manual](https://gsketch.app/docs/) · [Support](https://gworkshop.app/support/) · [Donate](https://gsketch.app/donate/)
 
 ![GSketch](docs/screenshot.png)
 
@@ -27,12 +27,12 @@ Get the file for your computer from the [latest release](../../releases/latest).
 
 | Your computer | File |
 |---|---|
-| macOS (Apple Silicon and Intel) | `GSketch-0.1.33-macOS.dmg` |
-| Windows 10 / 11 (64-bit) | `GSketch-0.1.33-Windows-x64.zip` |
-| Windows 7 / 8 (64-bit) | `GSketch-0.1.33-Windows-win7-x64.zip` |
-| Windows 7 / 8 / 10 (32-bit) | `GSketch-0.1.33-Windows-win7-x86.zip` |
-| Linux x86_64 | `GSketch-0.1.33-Linux-x86_64.tar.gz` |
-| Linux ARM64 (Raspberry Pi 4/5, ARM laptops) | `GSketch-0.1.33-Linux-aarch64.tar.gz` |
+| macOS (Apple Silicon and Intel) | `GSketch-0.1.34-macOS.dmg` |
+| Windows 10 / 11 (64-bit) | `GSketch-0.1.34-Windows-x64.zip` |
+| Windows 7 / 8 (64-bit) | `GSketch-0.1.34-Windows-win7-x64.zip` |
+| Windows 7 / 8 / 10 (32-bit) | `GSketch-0.1.34-Windows-win7-x86.zip` |
+| Linux x86_64 | `GSketch-0.1.34-Linux-x86_64.tar.gz` |
+| Linux ARM64 (Raspberry Pi 4/5, ARM laptops) | `GSketch-0.1.34-Linux-aarch64.tar.gz` |
 
 `SHA256SUMS.txt` in the release lists a checksum for every file: `shasum -a 256 -c SHA256SUMS.txt`.
 
